@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whack-a-Mole Arena — ERA | CODE X</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+<header><span class="tag">ERA | CODE X · ENTERTAINMENT</span><h1>Whack-a-Mole Arena</h1><p class="sub">Moles pop up for a split second — tap them before they dive. Golden moles are worth 30, and long combos earn bonus points.</p></header>
+<section class="card">
+<div class="grid g3"><div class="stat"><b id="score">0</b><span>Score</span></div>
+<div class="stat"><b id="timeLeft">30</b><span>Seconds</span></div>
+<div class="stat"><b id="combo">×0</b><span>Combo</span></div></div>
+<div class="grid g2" style="margin-top:14px">
+<div><label>Game length</label><div class="seg" id="durSeg">
+<button data-dur="30" class="on">30 seconds</button><button data-dur="60" class="ghost">60 seconds</button></div></div>
+<div><label>Speed</label><div class="seg" id="speedSeg">
+<button data-speed="chill" class="ghost">Chill</button><button data-speed="normal" class="on">Normal</button><button data-speed="turbo" class="ghost">Turbo</button></div></div></div>
+<div class="row" style="margin-top:8px"><label class="switch"><input type="checkbox" id="penalty"> Miss penalty (−5)</label>
+<span class="grow"></span><span class="chip" id="best">Best: —</span></div>
+<p class="msg" id="msg">Press Start, then tap the moles as they appear.</p>
+<div id="grid" role="grid" aria-label="Whack a mole grid"></div>
+<div class="row" style="justify-content:center;margin-top:16px">
+<button id="startBtn">&#9654; Start Game</button>
+<button id="stopBtn" class="ghost" disabled>Stop</button></div></section>
+<footer class="brand"><div>DEVELOPER : PROFESSOR | PARI</div><div>TEAM : ERA | FAMILY</div><a class="wa" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">&#9733; Join WhatsApp Channel</a></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
